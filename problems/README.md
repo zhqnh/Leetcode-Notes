@@ -17,6 +17,7 @@ problems/
 | 题号 | 题目 | 解题记录 |
 | --- | --- | --- |
 | 0242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 待整理 |
+| 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [solution.md](0283-Move-Zeroes/solution.md) |
 | 0459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | [solution.md](0459-Repeated-Substring-Pattern/solution.md) |
 
 ## 整理原则
